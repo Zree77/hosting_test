@@ -8,7 +8,7 @@ Pipeline {
   stages {
     stage('Checkout') {
       steps {
-        git branch: 'main', url: 'https://github.com/Doom710/hosting_test'
+        git branch: 'main', url: 'https://github.com/Zree77/hosting_test'
       }
     }
 
