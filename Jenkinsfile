@@ -51,7 +51,7 @@ Pipeline {
     stage('Update Deployment File') {
         environment {
             GIT_REPO_NAME = "hosting_test"
-            GIT_USER_NAME = "Doom710"
+            GIT_USER_NAME = "Zree77"
         }
         steps {
             withCredentials([string(credentialsId: 'github', variable: 'GITHUB_TOKEN')]) {
