@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: static-website
-        image: zree7/static-website:replaceImageTag
+        image: zree7/static-website:7
         ports:
         - containerPort: 80
         resources:
